@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx prisma *)",
+      "Bash(npx tsc *)",
+      "Bash(node -e \"const p = require\\('./package.json'\\); console.log\\('next:', p.dependencies.next\\)\")",
+      "Bash(curl -s \"https://api.qurancdn.com/api/qdc/verses/by_chapter/1?translations=131&words=true&word_fields=text_uthmani&per_page=5&page=1\")",
+      "Bash(node -e \"const d=require\\('fs'\\).readFileSync\\('/dev/stdin','utf8'\\); const j=JSON.parse\\(d\\); const v=j.verses?.[0]; console.log\\(JSON.stringify\\({verse_key:v?.verse_key,text_uthmani:v?.text_uthmani,has_translations:!!\\(v?.translations?.length\\)},null,2\\)\\)\")",
+      "Bash(node -e \"fetch\\('https://api.qurancdn.com/api/qdc/verses/by_chapter/1?translations=131&fields=text_uthmani&per_page=3&page=1'\\).then\\(r=>r.json\\(\\)\\).then\\(d=>{const v=d.verses[0];console.log\\(JSON.stringify\\({verse_key:v.verse_key,text_uthmani:v.text_uthmani?.slice\\(0,30\\),translations:v.translations},null,2\\)\\)}\\)\")",
+      "Bash(node -e \"fetch\\('https://api.qurancdn.com/api/qdc/verses/by_chapter/1?translations[]=131&fields=text_uthmani&per_page=3&page=1'\\).then\\(r=>r.json\\(\\)\\).then\\(d=>{const v=d.verses[0];console.log\\(JSON.stringify\\({verse_key:v.verse_key,translations:v.translations},null,2\\)\\)}\\)\")",
+      "Bash(node -e ' *)",
+      "Bash(npx next *)",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\AhmedJeng\\\\Documents\\\\dev\\\\tadabbur\" -Force)",
+      "Bash(Select-Object Name, PSIsContainer)",
+      "Bash(Format-Table -AutoSize)",
+      "Bash(node --input-type=module)",
+      "Bash(2>&1)",
+      "Bash(python -c ' *)",
+      "Bash(timeout 5 npx tsx --eval \"console.log\\('start'\\); import\\('@auth/prisma-adapter'\\).then\\(m => console.log\\('ok', Object.keys\\(m\\)\\)\\).catch\\(e => console.error\\('fail', e.message\\)\\); console.log\\('end'\\)\")",
+      "Bash(echo \"done $?\")",
+      "Bash(timeout 10 npx tsx --eval ' *)",
+      "Bash(echo \"exit $?\")",
+      "Bash(timeout 15 npx tsx --eval ' *)",
+      "Bash(timeout 15 node -e ' *)",
+      "Bash(xargs grep -l \"POST.*GET\\\\|GET.*POST\\\\|handler as GET\")",
+      "Bash(cd c:/Users/AhmedJeng\\\\Documents/dev/tadabbur && grep -A5 \"authOptions\\\\|PrismaAdapter\\\\|handler as GET\\\\|handler as POST\" \".next/dev/server/chunks/[root-of-the-server]__0-8exyi._.js\" 2>&1 | head -60)",
+      "Read(//c/Users/AhmedJengDocuments/dev/**)",
+      "Bash(python -c \"import json; d=json.load\\(open\\('.next/dev/routes-manifest.json'\\)\\); [print\\(r['page'], '->', r.get\\('regex', ''\\)\\) for r in d.get\\('dynamicRoutes', []\\) if 'auth' in r.get\\('page',''\\).lower\\(\\)]\")",
+      "Bash(node -e \"const m = require\\('./node_modules/next/dist/server/app-render/dynamic-rendering.js'\\); console.log\\('ok'\\)\")",
+      "Bash(node -e \"const m = require\\('./node_modules/next/dist/server/request/cookies.js'\\); console.log\\('keys:', Object.keys\\(m\\).join\\(', '\\)\\)\")"
+    ]
+  }
+}

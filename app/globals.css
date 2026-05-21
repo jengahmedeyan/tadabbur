@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-teal-50: #E1F5EE;
+  --color-teal-100: #9FE1CB;
+  --color-teal-200: #5DCAA5;
+  --color-teal-500: #1D9E75;
+  --color-teal-600: #178a63;
+  --color-teal-700: #0F6E56;
+  --color-teal-800: #0a4f3d;
+  --color-teal-900: #04342C;
+  --color-amber-50: #fffbeb;
+  --color-amber-500: #f59e0b;
+  --color-amber-700: #b45309;
+}
+
+body {
+  background: #f9fafb;
+  color: #171717;
+}
+
+.dark body {
+  background: #030712;
+  color: #f9fafb;
+}
+
+/* Animate-in utility for slide-in effect */
+@keyframes slide-in-from-bottom-4 {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-in {
+  animation-fill-mode: both;
+}
+
+.slide-in-from-bottom-4 {
+  animation-name: slide-in-from-bottom-4;
+}
+
+.duration-500 {
+  animation-duration: 500ms;
+}
+
+/* Tajweed colour rules */
+tajweed[class=ham_wasl]         { color: #AAAAAA; }
+tajweed[class=laam_shamsiyah]   { color: #AAAAAA; }
+tajweed[class=madda_normal]     { color: #537FFF; }
+tajweed[class=madda_permissible]{ color: #4BC8CF; }
+tajweed[class=madda_necessary]  { color: #000EBC; }
+tajweed[class=ghunna]           { color: #FF7E1E; text-decoration: overline 2px; }
+tajweed[class=qalqala]          { color: #DD5500; }
+tajweed[class=ikhfa]            { color: #9400A8; }
+tajweed[class=ikhfa_shafawi]    { color: #D500B7; }
+tajweed[class=idgham_shafawi]   { color: #A1A1FF; }
+tajweed[class=idgham]           { color: #169200; }
+tajweed[class=idgham_ghunnah]   { color: #169200; }
+tajweed[class=iqlab]            { color: #26BFFD; }
+tajweed[class=end]              { color: inherit; }
+
+/* Dark-mode tajweed overrides — boost contrast on dark backgrounds */
+.dark tajweed[class=madda_necessary]  { color: #7B93FF; }
+.dark tajweed[class=ikhfa]            { color: #CC44EE; }
+.dark tajweed[class=ikhfa_shafawi]    { color: #EE44DD; }
+.dark tajweed[class=idgham]           { color: #22CC00; }
+.dark tajweed[class=idgham_ghunnah]   { color: #22CC00; }
+
+/* Slide-in from top for tooltip */
+@keyframes slide-in-from-top-1 {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.slide-in-from-top-1 { animation-name: slide-in-from-top-1; }
+
+/* fade-in */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+.fade-in { animation-name: fade-in; }
+
+/* Line clamp */
+.line-clamp-4 {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
